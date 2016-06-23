@@ -1,8 +1,12 @@
+# Important note
+
 * Remember this project is not maintained anymore *
 
 If you are interested in the latest version of `paris-traceroute`, please checkout the new implementation [here](https://github.com/libparistraceroute/libparistraceroute): `libparistraceroute` provides a library dedicated to active network measurement and the new implementation of `paris-traceroute`.
 
-* Installation *
+Contributions are welcome, but libparistraceroute team does not maintain this legacy version of `paris-traceroute`.
+
+# Installation
 
 1) Get the sources:
 
